@@ -47,7 +47,7 @@ async function init() {
             alert('Вы выбрали 2 одинаковые валюты.')
             return
         }
-        const result = value * (kurs_is / kurs_v)
+        const result = Number((value * (kurs_is / kurs_v)).toFixed(2))
         h1.textContent = result
     })
 }
