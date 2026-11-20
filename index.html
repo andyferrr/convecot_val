@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конвектор валют</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./index.js" defer></script>
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="top">
+        <div class="wrap">
+            <a href="./index.html" class="logo">Конвектор</a>
+
+            <!-- Меню -->
+            <nav class="menu">
+                <a href="./index.html" class="active">Главная</a>
+                <a href="./country.html">Страны</a>
+                <a href="./about.html">О проекте</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основная часть страницы -->
+    <main>
+        <div class="wrap">
+            <h1>Конвертер валют</h1>
+            <p class="lead">Курсы Центрального банка РФ на сегодня.</p>
+
+            <!-- Форма перевода -->
+            <div class="form">
+                <label class="field">Сумма
+                    <input id="input1" type="text" inputmode="decimal" placeholder="Введите число">
+                </label>
+
+                <label class="field">Из
+                    <select id="select1" class="select"></select>
+                </label>
+
+                <label class="field">В
+                    <select id="select2" class="select"></select>
+                </label>
+
+                <button id="btn" class="btn">Перевести</button>
+            </div>
+
+            <!-- Результат -->
+            <div class="box">
+                <span>Результат</span>
+                <div id="h1" class="result">—</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="foot">
+        <div class="wrap">
+
+            <!-- Ссылки -->
+            <div>
+                <a href="./index.html">Конвектор</a> ·
+                <a href="./country.html">Страны</a> ·
+                <a href="./about.html">О проекте</a>
+            </div>
+
+            <!-- Источник курсов -->
+            <div>Курсы ЦБ РФ · 2026</div>
+        </div>
+    </footer>
+
+</body>
+</html>

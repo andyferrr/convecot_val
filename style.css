@@ -1,0 +1,173 @@
+/* Общие стили страницы */
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Общая ширина контента */
+.wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.top {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Логотип и меню в одной строке */
+.top .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+/* Логотип */
+.logo {
+    color: #111;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Ссылки меню */
+.menu a {
+    margin-left: 20px;
+    color: #666;
+    text-decoration: none;
+}
+
+/* Наведение и активный пункт меню */
+.menu a:hover,
+.menu .active {
+    color: #111;
+}
+
+/* Основная часть страницы */
+main {
+    padding: 40px 0;
+}
+
+/* Заголовок */
+h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+/* Подзаголовок */
+.lead {
+    margin: 0 0 30px;
+    color: #666;
+    font-size: 15px;
+}
+
+/* Форма в одну строку */
+.form {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+/* Подпись и поле */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Поле для суммы */
+.field input {
+    width: 160px;
+    height: 42px;
+    padding: 0 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Выбор валюты */
+.field select {
+    width: 240px;
+    height: 42px;
+    padding: 0 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 15px;
+}
+
+/* Рамка при выборе поля */
+.field input:focus,
+.field select:focus {
+    border-color: #111;
+    outline: none;
+}
+
+/* Кнопка */
+.btn {
+    height: 42px;
+    padding: 0 20px;
+    border: 1px solid #111;
+    border-radius: 6px;
+    background: #111;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Блок результата */
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    padding: 18px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* Подпись «Результат» */
+.box span {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Само число */
+.result {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Подвал */
+.foot {
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Две части подвала в одной строке */
+.foot .wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Ссылки подвала */
+.foot a {
+    color: #666;
+    text-decoration: none;
+}
+
+/* Наведение на ссылки подвала */
+.foot a:hover {
+    color: #111;
+}
