@@ -171,3 +171,97 @@ h1 {
 .foot a:hover {
     color: #111;
 }
+
+
+
+/* ===== Адаптив для телефонов ===== */
+@media (max-width: 640px) {
+    /* Чуть меньше отступы по бокам */
+    .field select {
+        width: 100%;
+        height: 38px;          /* ниже стандартных 42px */
+        padding: 0 8px;
+        font-size: 14px;       /* чуть мельче, чтобы влезало */
+    }
+    
+    /* На всякий случай — поля ввода тоже компактнее */
+    .field input {
+        height: 38px;
+        font-size: 14px;
+    }
+    
+    .field {
+        font-size: 13px;       /* подписи «Из» / «В» */
+        gap: 4px;
+    }
+    .wrap {
+        padding: 0 16px;
+    }
+
+    /* Шапка: логотип и меню в столбик */
+    .top .wrap {
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        padding: 12px 16px;
+        gap: 8px;
+    }
+
+    .menu a {
+        margin: 0 10px;
+    }
+
+    /* Меньше вертикальные отступы */
+    main {
+        padding: 24px 0;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .lead {
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    /* Форма в столбик на всю ширину */
+    .form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .field input,
+    .field select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* Блок результата: подпись сверху, число снизу */
+    .box {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        margin-top: 20px;
+        padding: 14px 16px;
+    }
+
+    .result {
+        font-size: 22px;
+    }
+
+    /* Подвал в столбик */
+    .foot {
+        margin-top: 30px;
+    }
+
+    .foot .wrap {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
